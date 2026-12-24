@@ -4,6 +4,8 @@ A console-based spell checker written in C++ using a **Trie (prefix
 tree)** data structure. The dictionary of 742 words is loaded from
 `dictionary.txt` into the Trie at startup.
 
+![Spell Checker sample output](sample-output.png)
+
 ## Features
 
 Menu-driven system with 9 options:
@@ -50,3 +52,7 @@ Or open it in Dev-C++ / Code::Blocks and press Run.
 ## Author
 
 Zainab Wasim
+
+## License
+
+MIT License - see [LICENSE](LICENSE).
